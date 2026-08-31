@@ -1,0 +1,176 @@
+{
+  "users": [
+    {
+      "_id": "usr_cit_01",
+      "name": "Abdul Ghafoor",
+      "email": "citizen@example.com",
+      "passwordHash": "$2b$10$d.aeizWi5zBJ/v5DPBekE.rUUNpDk5Ao6KSkS/15goVer.TW1xhR2",
+      "role": "citizen",
+      "createdAt": "2026-08-01T00:18:52.951Z"
+    },
+    {
+      "_id": "usr_cit_02",
+      "name": "Bibi Maryam Kakar",
+      "email": "maryam@example.com",
+      "passwordHash": "$2b$10$d.aeizWi5zBJ/v5DPBekE.rUUNpDk5Ao6KSkS/15goVer.TW1xhR2",
+      "role": "citizen",
+      "createdAt": "2026-08-11T00:18:52.951Z"
+    },
+    {
+      "_id": "usr_off_01",
+      "name": "Engr. Tariq Baloch",
+      "email": "officer@gov.org",
+      "passwordHash": "$2b$10$jUK0dcKQ1/Mh8U571eTsjOr/yYkhH19nnawkDpFunHC/Dgu7DuugS",
+      "role": "officer",
+      "department": "Quetta Municipal Corporation (QMC) - Sanitation & Roads",
+      "createdAt": "2026-07-17T00:18:52.951Z"
+    },
+    {
+      "_id": "usr_1788135687810_n04dx",
+      "name": "Abdul Ghafoor",
+      "email": "imabdulghafoor9@gmail.com",
+      "passwordHash": "$2b$10$wyjz2yBI6e6/vg1goDU0/Or.015EfLn03hTEqDcCJ3VIECiXgydfK",
+      "role": "citizen",
+      "createdAt": "2026-08-31T00:21:27.810Z"
+    }
+  ],
+  "complaints": [
+    {
+      "_id": "cmp_001",
+      "title": "Deep road crater causing severe traffic jam near Sariab Road Custom Checkpost",
+      "description": "Large trench-like pothole in the main lane right in front of the Sariab Road Customs chowk. Multiple rickshaws and two-wheelers have skid during evening peak hours. Rainwater accumulation is worsening traffic congestion.",
+      "category": "Road",
+      "area": "Sariab Road",
+      "status": "pending",
+      "upvotes": 28,
+      "upvotedBy": [
+        "usr_cit_01",
+        "usr_cit_02"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?auto=format&fit=crop&w=800&q=80",
+      "createdBy": "usr_cit_01",
+      "citizenName": "Abdul Ghafoor",
+      "citizenEmail": "citizen@example.com",
+      "createdAt": "2026-08-25T00:18:52.951Z",
+      "updatedAt": "2026-08-25T00:18:52.951Z",
+      "feedbackPending": false,
+      "feedbackGiven": false
+    },
+    {
+      "_id": "cmp_002",
+      "title": "Overflowing QMC garbage container outside Liaquat Park & Bacha Khan Chowk",
+      "description": "Large waste bin overflowing on the pedestrian pathway near Liaquat Park entrance on Jinnah Road. Strong stench and stray animals scattering refuse across the main avenue.",
+      "category": "Garbage",
+      "area": "Jinnah Road",
+      "status": "in-progress",
+      "upvotes": 34,
+      "upvotedBy": [
+        "usr_cit_01"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1605600659873-d808a13e4d2a?auto=format&fit=crop&w=800&q=80",
+      "createdBy": "usr_cit_02",
+      "citizenName": "Bibi Maryam Kakar",
+      "citizenEmail": "maryam@example.com",
+      "officerRemark": "QMC sanitation compactor truck (Vehicle #QA-2024-QMC) assigned for immediate morning clearance and bin relocation.",
+      "officerId": "usr_off_01",
+      "officerName": "Engr. Tariq Baloch",
+      "createdAt": "2026-08-27T00:18:52.951Z",
+      "updatedAt": "2026-08-30T00:18:52.951Z",
+      "feedbackPending": false,
+      "feedbackGiven": false
+    },
+    {
+      "_id": "cmp_003",
+      "title": "WASA main water supply feeder pipe leakage flooding Spiny Road",
+      "description": "Clean drinking water trunk line is cracked near Spiny Road grid station intersection. Massive water loss while nearby residential streets are facing severe low pressure.",
+      "category": "Water",
+      "area": "Spiny Road",
+      "status": "pending",
+      "upvotes": 41,
+      "upvotedBy": [
+        "usr_cit_01",
+        "usr_cit_02"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1584438784894-089d6a62b8fa?auto=format&fit=crop&w=800&q=80",
+      "createdBy": "usr_cit_01",
+      "citizenName": "Abdul Ghafoor",
+      "citizenEmail": "citizen@example.com",
+      "createdAt": "2026-08-23T00:18:52.951Z",
+      "updatedAt": "2026-08-23T00:18:52.951Z",
+      "feedbackPending": false,
+      "feedbackGiven": false
+    },
+    {
+      "_id": "cmp_004",
+      "title": "QESCO streetlights out along Zarghoon Road / Railway Station stretch",
+      "description": "Over 8 consecutive LED high-mast poles are non-functional after sunset from Governor House turn toward Quetta Railway Station. Area is pitch dark for commuters.",
+      "category": "Electricity",
+      "area": "Zarghoon Road",
+      "status": "resolved",
+      "upvotes": 19,
+      "upvotedBy": [
+        "usr_cit_02"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80",
+      "createdBy": "usr_cit_01",
+      "citizenName": "Abdul Ghafoor",
+      "citizenEmail": "citizen@example.com",
+      "officerRemark": "QESCO & QMC electrical unit replaced faulty 100A main breaker and insulated overhead phase wire. All luminaires operational.",
+      "officerId": "usr_off_01",
+      "officerName": "Engr. Tariq Baloch",
+      "createdAt": "2026-08-19T00:18:52.951Z",
+      "updatedAt": "2026-08-29T00:18:52.951Z",
+      "resolvedAt": "2026-08-29T00:18:52.951Z",
+      "feedbackPending": false,
+      "feedbackGiven": true,
+      "feedbackRating": 5,
+      "feedbackComment": "Prompt resolution by QMC engineering staff. Zarghoon Road is well lit now.",
+      "feedbackSubmittedAt": "2026-08-30T00:18:52.951Z"
+    },
+    {
+      "_id": "cmp_005",
+      "title": "Dangerous low-hanging electric cable touching tree branches on Brewery Road",
+      "description": "Loose 11kV conductor dangling low above the pedestrian footpath near Bolan Medical College (BMC) gate on Brewery Road. Poses acute electrocution hazard.",
+      "category": "Electricity",
+      "area": "Brewery Road",
+      "status": "in-progress",
+      "upvotes": 26,
+      "upvotedBy": [
+        "usr_cit_01"
+      ],
+      "createdBy": "usr_cit_02",
+      "citizenName": "Bibi Maryam Kakar",
+      "citizenEmail": "maryam@example.com",
+      "officerRemark": "QESCO Brewery Sub-Division emergency line team dispatched to re-tension conductor wire with bucket vehicle.",
+      "officerId": "usr_off_01",
+      "officerName": "Engr. Tariq Baloch",
+      "createdAt": "2026-08-29T00:18:52.951Z",
+      "updatedAt": "2026-08-30T00:18:52.951Z",
+      "feedbackPending": false,
+      "feedbackGiven": false
+    },
+    {
+      "_id": "cmp_006",
+      "title": "Broken stormwater drain slab outside Commercial Market in Satellite Town",
+      "description": "Heavy reinforced drain slab collapsed under delivery freight on Mini Market Road, Satellite Town Block 3. Open gutter pit poses hazard for school children.",
+      "category": "Road",
+      "area": "Satellite Town",
+      "status": "resolved",
+      "upvotes": 15,
+      "upvotedBy": [
+        "usr_cit_01"
+      ],
+      "createdBy": "usr_cit_01",
+      "citizenName": "Abdul Ghafoor",
+      "citizenEmail": "citizen@example.com",
+      "officerRemark": "Pre-cast RCC heavy slab placed by QMC civil works team with asphalt edging.",
+      "officerId": "usr_off_01",
+      "officerName": "Engr. Tariq Baloch",
+      "createdAt": "2026-08-17T00:18:52.951Z",
+      "updatedAt": "2026-08-28T00:18:52.951Z",
+      "resolvedAt": "2026-08-28T00:18:52.951Z",
+      "feedbackPending": true,
+      "feedbackGiven": false
+    }
+  ]
+}

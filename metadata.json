@@ -1,0 +1,6 @@
+{
+  "name": "Quetta City Complaint Portal",
+  "description": "Official Government of Balochistan public grievance redressal and municipal services portal for Quetta City, Pakistan (Quetta Municipal Corporation, WASA Quetta, QESCO).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
